@@ -1,2 +1,3 @@
-# modern-music-streaming-rf3k
+# Modern Music Streaming Rf3K
+
 A music streaming service for modern development workflows.
